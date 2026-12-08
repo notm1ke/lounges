@@ -1,0 +1,59 @@
+name: Plaza Premium Lounge
+slug: dfw-plaza-premium-lounge-d15
+location: Terminal D, second level, opposite gates D15-D16
+access:
+  - credential: dragon_pass
+    restrictions: null
+  - credential: lounge_key
+    restrictions: null
+allowsArrivals: false
+operator: Plaza Premium
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "32.8951646"
+longitude: "-97.03980430000001"
+terminal: Terminal D
+hours:
+  days:
+    - day: Monday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Tuesday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Wednesday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Thursday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Friday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Saturday
+      startTime: 07:00
+      endTime: 22:00
+    - day: Sunday
+      startTime: 07:00
+      endTime: 22:00
+  timezone: America/Chicago
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - press
+  - tv
+  - fim
+  - phone
+foodOptions:
+  - Complimentary Snacks
+  - Complimentary Finger Food
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+  - Complimentary Liquor
+closed: false

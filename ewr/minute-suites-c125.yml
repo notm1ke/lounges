@@ -1,0 +1,48 @@
+name: Minute Suites
+slug: ewr-minute-suites-c125
+location: Terminal C, near gate C125, after security
+access:
+  - credential: priority_pass
+    restrictions: null
+allowsArrivals: false
+operator: Minute Suites
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "40.69647615357382"
+longitude: "-74.17794384566639"
+terminal: Terminal C
+hours:
+  days:
+    - day: Monday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Tuesday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Wednesday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Thursday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Friday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Saturday
+      startTime: 00:00
+      endTime: 00:00
+    - day: Sunday
+      startTime: 00:00
+      endTime: 00:00
+  timezone: America/New_York
+amenities:
+  - complimentary_wifi
+  - paid_private_rooms
+  - air_conditioning
+  - accessible
+  - tv
+  - fim
+foodOptions: []
+drinks: []
+closed: false

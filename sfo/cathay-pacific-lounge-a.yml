@@ -28,28 +28,50 @@ latitude: "37.61367790670055"
 longitude: "-122.38884315441436"
 terminal: International Terminal A
 hours:
+  # per cathaypacific.com SFO page; some regional pages say it follows the CX flight schedule, and a Qantas listing says temporarily closed. checked 2026-12
   days:
     - day: Monday
+      startTime: 07:25
+      endTime: 10:55
+    - day: Monday
       startTime: 18:55
-      endTime: 22:40
+      endTime: 22:25
+    - day: Tuesday
+      startTime: 07:25
+      endTime: 10:55
     - day: Tuesday
       startTime: 18:55
-      endTime: 23:20
+      endTime: 22:25
     - day: Wednesday
       startTime: 07:25
-      endTime: 11:10,18:55
+      endTime: 10:55
+    - day: Wednesday
+      startTime: 18:55
+      endTime: 22:25
+    - day: Thursday
+      startTime: 07:25
+      endTime: 10:55
     - day: Thursday
       startTime: 18:55
-      endTime: 23:20
+      endTime: 22:25
+    - day: Friday
+      startTime: 07:25
+      endTime: 10:55
     - day: Friday
       startTime: 18:55
-      endTime: 23:20
+      endTime: 22:25
+    - day: Saturday
+      startTime: 07:25
+      endTime: 10:55
     - day: Saturday
       startTime: 18:55
-      endTime: 23:20
+      endTime: 22:25
     - day: Sunday
       startTime: 07:25
-      endTime: 11:10,18:55
+      endTime: 10:55
+    - day: Sunday
+      startTime: 18:55
+      endTime: 22:25
   timezone: America/Los_Angeles
 amenities:
   - bathroom

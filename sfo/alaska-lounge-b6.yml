@@ -8,6 +8,8 @@ access:
     restrictions: null
   - credential: american_citi_executive
     restrictions: null
+  - credential: priority_pass
+    restrictions: US$15 per person fee paid at the lounge. Same-day Alaska or partner boarding pass required.
   - credential: qantas_club
     restrictions: null
   - credential: military

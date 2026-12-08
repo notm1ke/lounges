@@ -33,25 +33,46 @@ hours:
   days:
     - day: Monday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Monday
+      startTime: 14:00
+      endTime: 21:30
     - day: Tuesday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Tuesday
+      startTime: 14:00
+      endTime: 21:30
     - day: Wednesday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Wednesday
+      startTime: 14:00
+      endTime: 21:30
     - day: Thursday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Thursday
+      startTime: 14:00
+      endTime: 21:30
     - day: Friday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Friday
+      startTime: 14:00
+      endTime: 21:30
     - day: Saturday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Saturday
+      startTime: 14:00
+      endTime: 21:30
     - day: Sunday
       startTime: 04:30
-      endTime: 13:00,14:00
+      endTime: 13:00
+    - day: Sunday
+      startTime: 14:00
+      endTime: 21:30
   timezone: America/New_York
 amenities:
   - bathroom
@@ -68,4 +89,4 @@ foodOptions:
 drinks:
   - Complimentary Soft Drinks
   - Complimentary Full Bar
-closed: false
+closed: true # temporarily closed (refurbishment since ~Aug 2026, ~4 months); reopening TBD, checked 2026-12

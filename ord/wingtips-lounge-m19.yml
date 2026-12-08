@@ -1,0 +1,57 @@
+name: Wingtips Lounge
+slug: ord-wingtips-lounge-m19
+location: Terminal 5, Concourse M rotunda, between gates M19-M20
+access:
+  - credential: amex_platinum
+    restrictions: null
+  - credential: amex_platinum_business
+    restrictions: null
+  - credential: lounge_key
+    restrictions: Max. 3 hour stay.
+  - credential: priority_pass
+    restrictions: Max. 3 hour stay.
+allowsArrivals: false
+operator: Wingtips
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "41.97393835852338"
+longitude: "-87.88907164986267"
+terminal: Terminal 5
+hours:
+  days:
+    - day: Monday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Tuesday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Wednesday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Thursday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Friday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Saturday
+      startTime: 08:00
+      endTime: 22:00
+    - day: Sunday
+      startTime: 08:00
+      endTime: 22:00
+  timezone: America/Chicago
+amenities:
+  - bathroom
+  - bar
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+closed: false

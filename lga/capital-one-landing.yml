@@ -1,0 +1,54 @@
+name: Capital One Landing
+slug: lga-capital-one-landing-b
+location: Terminal B, skybridge toward gates 11-31
+access:
+  - credential: capital_one_venture_x
+    restrictions: null
+allowsArrivals: false
+operator: Capital One
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "40.77530120889949"
+longitude: "-73.87213468551637"
+terminal: Terminal B
+hours:
+  days:
+    - day: Monday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Tuesday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Wednesday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Thursday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Friday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Saturday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Sunday
+      startTime: 05:00
+      endTime: 22:00
+  timezone: America/New_York
+amenities:
+  - bathroom
+  - bar
+  - complimentary_wifi
+  - barista_coffee
+  - air_conditioning
+  - accessible
+  - fim
+foodOptions:
+  - Complimentary Snacks
+  - Complimentary Hot Buffet
+  - Complimentary Full Service Restaurant
+  - Food For Sale
+drinks:
+  - Complimentary Full Bar
+closed: false

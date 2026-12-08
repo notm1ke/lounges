@@ -1,0 +1,59 @@
+name: Delta One Lounge
+slug: sea-delta-one-lounge-a11
+location: Main Terminal, Concourse A, upstairs from the Delta Sky Club across from gate A11
+access: []
+allowsArrivals: false
+operator: Delta
+alliance: SkyTeam
+allianceLevel: SkyTeam Elite Plus
+allianceMembers:
+  - Delta
+  - LATAM Airlines Brasil
+  - LATAM Airlines Chile
+  - LATAM Airlines Peru
+  - Virgin Atlantic
+latitude: "47.439056864966894"
+longitude: "-122.29746208049965"
+terminal: Main Terminal, Concourse A
+hours:
+  days:
+    - day: Monday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Tuesday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Wednesday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Thursday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Friday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Saturday
+      startTime: 08:00
+      endTime: 21:30
+    - day: Sunday
+      startTime: 08:00
+      endTime: 21:30
+  timezone: America/Los_Angeles
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - press
+  - tv
+  - fim
+foodOptions:
+  - Complimentary Full Service Restaurant
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+  - Complimentary Liquor
+  - Premium Drinks For Sale
+closed: false

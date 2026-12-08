@@ -13,14 +13,6 @@ access:
     restrictions: null
   - credential: priority_pass
     restrictions: null
-  - credential: amex_centurion
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum_business
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum_intl
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
 allowsArrivals: false
 operator: Lufthansa
 alliance: Star Alliance
@@ -94,4 +86,4 @@ foodOptions:
 drinks:
   - Complimentary Soft Drinks
   - Complimentary Full Bar
-closed: false
+closed: true # temporarily closed (renovation since Oct 2025); reopening TBD, checked 2026-12

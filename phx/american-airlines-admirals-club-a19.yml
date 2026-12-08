@@ -36,26 +36,26 @@ terminal: Terminal 4, Concourse A
 hours:
   days:
     - day: Monday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Tuesday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Wednesday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Thursday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Friday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Saturday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
     - day: Sunday
-      startTime: 03:30
-      endTime: 21:30
+      startTime: 06:00
+      endTime: 20:00
   timezone: America/Phoenix
 amenities:
   - bathroom

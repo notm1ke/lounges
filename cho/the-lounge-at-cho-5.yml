@@ -1,5 +1,5 @@
 name: The Lounge at CHO
-slug: cae-the-lounge-at-cho-5
+slug: cho-the-lounge-at-cho-5
 location: Near gate 5
 access: []
 allowsArrivals: false
@@ -13,25 +13,25 @@ terminal: ""
 hours:
   days:
     - day: Monday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Tuesday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Wednesday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Thursday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Friday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Saturday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
     - day: Sunday
-      startTime: 09:00
+      startTime: 07:00
       endTime: 17:00
   timezone: America/New_York
 amenities:

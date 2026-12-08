@@ -70,4 +70,4 @@ foodOptions:
 drinks:
   - Complimentary Soft Drinks
   - Complimentary Full Bar
-closed: false
+closed: true # temporarily closed (flooding/plumbing damage since late June 2026); reopening TBD, checked 2026-12

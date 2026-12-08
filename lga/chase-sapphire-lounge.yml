@@ -4,10 +4,6 @@ location: Terminal B, near Brooklyn Diner and gates 41-59
 access:
   - credential: chase_sapphire_reserve
     restrictions: null
-  - credential: priority_pass
-    restrictions: One visit per year
-  - credential: lounge_key
-    restrictions: null
 allowsArrivals: false
 operator: Chase 
 alliance: None

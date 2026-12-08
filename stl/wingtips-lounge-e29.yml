@@ -27,16 +27,25 @@ hours:
       endTime: 20:00
     - day: Wednesday
       startTime: 07:00
-      endTime: 13:00,15:30
+      endTime: 13:00
+    - day: Wednesday
+      startTime: 15:30
+      endTime: 20:00
     - day: Thursday
       startTime: 07:00
       endTime: 20:00
     - day: Friday
       startTime: 07:00
-      endTime: 13:00,15:30
+      endTime: 13:00
+    - day: Friday
+      startTime: 15:30
+      endTime: 20:00
     - day: Sunday
       startTime: 07:00
-      endTime: 13:00,15:30
+      endTime: 13:00
+    - day: Sunday
+      startTime: 15:30
+      endTime: 20:00
   timezone: America/Chicago
 amenities:
   - bathroom

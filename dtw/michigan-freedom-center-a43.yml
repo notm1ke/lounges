@@ -1,0 +1,49 @@
+name: Michigan Freedom Center
+slug: dtw-michigan-freedom-center-a43
+location: McNamara Terminal, Concourse A, near gate A43
+access:
+  - credential: military
+    restrictions: null
+allowsArrivals: false
+operator: Michigan Freedom Center
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "42.20903869672766"
+longitude: "-83.35730016231538"
+terminal: McNamara Terminal
+hours:
+  days:
+    - day: Monday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Tuesday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Wednesday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Thursday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Friday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Saturday
+      startTime: 06:00
+      endTime: 22:00
+    - day: Sunday
+      startTime: 06:00
+      endTime: 22:00
+  timezone: America/Detroit
+amenities:
+  - bathroom
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

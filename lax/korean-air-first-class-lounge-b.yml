@@ -1,7 +1,7 @@
 name: Korean Air First Class Lounge
 slug: lax-korean-air-first-class-b
 location: Tom Bradley International Terminal (Terminal B), after security, level
-  5 (above Duty Free)
+  6
 access: []
 allowsArrivals: false
 operator: Korean Air
@@ -15,26 +15,47 @@ terminal: Tom Bradley International Terminal (Terminal B)
 hours:
   days:
     - day: Monday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Monday
+      startTime: 19:30
+      endTime: 23:50
     - day: Tuesday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Tuesday
+      startTime: 19:30
+      endTime: 23:50
     - day: Wednesday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Wednesday
+      startTime: 19:30
+      endTime: 23:50
     - day: Thursday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Thursday
+      startTime: 19:30
+      endTime: 23:50
     - day: Friday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Friday
+      startTime: 19:30
+      endTime: 23:50
     - day: Saturday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Saturday
+      startTime: 19:30
+      endTime: 23:50
     - day: Sunday
-      startTime: 07:00
-      endTime: 22:40
+      startTime: 09:00
+      endTime: 13:00
+    - day: Sunday
+      startTime: 19:30
+      endTime: 23:50
   timezone: America/Los_Angeles
 amenities:
   - bathroom
@@ -55,4 +76,4 @@ drinks:
   - Complimentary House Wine And Beer
   - Complimentary Liquor
   - Complimentary Full Bar
-closed: true
+closed: false

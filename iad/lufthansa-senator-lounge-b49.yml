@@ -1,15 +1,7 @@
 name: Lufthansa Senator Lounge
 slug: iad-lufthansa-senator-lounge-b49
 location: Concourse B, near gates B49 - B51
-access:
-  - credential: amex_centurion
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum_business
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum_intl
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
+access: []
 allowsArrivals: false
 operator: Lufthansa
 alliance: Star Alliance
@@ -85,4 +77,4 @@ foodOptions:
 drinks:
   - Complimentary Soft Drinks
   - Complimentary Full Bar
-closed: false
+closed: true # temporarily closed (renovation since Oct 2025); reopening TBD, checked 2026-12

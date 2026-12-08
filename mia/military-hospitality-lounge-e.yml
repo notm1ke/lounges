@@ -1,0 +1,42 @@
+name: Military Hospitality Lounge
+slug: mia-military-hospitality-lounge-e
+location: Concourse E, landside (before security), level 2, across from Air Margaritaville
+access:
+  - credential: military
+    restrictions: null
+allowsArrivals: false
+operator: Independent
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "25.79492615607932"
+longitude: "-80.27967453002931"
+terminal: Concourse E, landside (before security)
+hours:
+  days:
+    - day: Monday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Tuesday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Wednesday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Thursday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Friday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Saturday
+      startTime: 09:00
+      endTime: 17:00
+    - day: Sunday
+      startTime: 09:00
+      endTime: 17:00
+  timezone: America/New_York
+amenities: []
+foodOptions: []
+drinks: []
+closed: false

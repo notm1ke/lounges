@@ -1,0 +1,51 @@
+name: USO Center
+slug: sea-uso-center
+location: Main Terminal, mezzanine above Checkpoint 4, landside (before security)
+access:
+  - credential: military
+    restrictions: null
+allowsArrivals: false
+operator: USO
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "47.44323298501647"
+longitude: "-122.30323791503908"
+terminal: Main Terminal
+hours:
+  days:
+    - day: Monday
+      startTime: 08:00
+      endTime: 04:00
+    - day: Tuesday
+      startTime: 08:00
+      endTime: 00:00
+    - day: Wednesday
+      startTime: 08:00
+      endTime: 04:00
+    - day: Thursday
+      startTime: 08:00
+      endTime: 00:00
+    - day: Friday
+      startTime: 08:00
+      endTime: 00:00
+    - day: Saturday
+      startTime: 08:00
+      endTime: 04:00
+    - day: Sunday
+      startTime: 08:00
+      endTime: 20:00
+  timezone: America/Los_Angeles
+amenities:
+  - bathroom
+  - business_center
+  - complimentary_wifi
+  - family_room
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

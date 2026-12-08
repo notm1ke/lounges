@@ -10,6 +10,8 @@ access:
     restrictions: null
   - credential: amex_platinum_intl
     restrictions: null
+  - credential: amex_delta_reserve
+    restrictions: null
   - credential: dragon_pass
     restrictions: null
   - credential: lounge_key

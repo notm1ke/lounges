@@ -1,0 +1,54 @@
+name: BlueHouse
+slug: jfk-jetblue-bluehouse-t5
+location: Terminal 5, across from gate 526
+access:
+  - credential: jetblue_mosaic_4
+    restrictions: Within 3 hours of departure.
+  - credential: jetblue_premier_card
+    restrictions: Within 3 hours of departure.
+  - credential: mint
+    restrictions: When flying JetBlue Mint on a transatlantic flight.
+allowsArrivals: false
+operator: JetBlue
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "40.6459"
+longitude: "-73.7788"
+terminal: Terminal 5
+hours:
+  days:
+    - day: Monday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Tuesday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Wednesday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Thursday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Friday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Saturday
+      startTime: 05:00
+      endTime: 22:00
+    - day: Sunday
+      startTime: 05:00
+      endTime: 22:00
+  timezone: America/New_York
+amenities:
+  - bathroom
+  - bar
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary Full Bar
+closed: false

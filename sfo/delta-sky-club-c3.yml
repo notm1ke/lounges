@@ -1,6 +1,6 @@
 name: Delta Sky Club
 slug: sfo-delta-sky-club-c3
-location: Terminal 2, Concourse C, near gate C3
+location: Terminal 1, Concourse C, near gate C3
 access:
   - credential: delta_sky_club
     restrictions: null
@@ -49,30 +49,30 @@ allianceMembers:
   - Xiamen Airlines
 latitude: "37.61535111328402"
 longitude: "-122.3835673928261"
-terminal: Terminal 2
+terminal: Terminal 1
 hours:
   days:
     - day: Monday
       startTime: 04:30
-      endTime: 00:00
+      endTime: 23:15
     - day: Tuesday
       startTime: 04:30
-      endTime: 21:45
+      endTime: 23:15
     - day: Wednesday
       startTime: 04:30
-      endTime: 21:45
+      endTime: 23:15
     - day: Thursday
       startTime: 04:30
-      endTime: 00:00
+      endTime: 23:15
     - day: Friday
       startTime: 04:30
-      endTime: 00:00
+      endTime: 23:15
     - day: Saturday
       startTime: 04:30
-      endTime: 21:45
+      endTime: 23:15
     - day: Sunday
       startTime: 04:30
-      endTime: 00:00
+      endTime: 23:15
   timezone: America/Los_Angeles
 amenities:
   - bathroom

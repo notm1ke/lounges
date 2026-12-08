@@ -1,0 +1,55 @@
+name: Chase Sapphire Lounge by The Club
+slug: las-chase-sapphire-lounge-c23
+location: Terminal 1, Concourse C, near gate C23 (two levels)
+access:
+  - credential: chase_sapphire_reserve
+    restrictions: null
+allowsArrivals: false
+operator: Chase
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "36.08156705755436"
+longitude: "-115.1387679556917"
+terminal: Terminal 1
+hours:
+  days:
+    - day: Monday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Tuesday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Wednesday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Thursday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Friday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Saturday
+      startTime: 04:30
+      endTime: 23:00
+    - day: Sunday
+      startTime: 04:30
+      endTime: 23:00
+  timezone: America/Los_Angeles
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - press
+  - tv
+  - fim
+foodOptions:
+  - Complimentary Snacks
+  - Complimentary Hot Buffet
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary Full Bar
+closed: false

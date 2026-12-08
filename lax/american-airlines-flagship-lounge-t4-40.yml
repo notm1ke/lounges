@@ -26,26 +26,26 @@ terminal: Terminal 4
 hours:
   days:
     - day: Monday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Tuesday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Wednesday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Thursday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Friday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Saturday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
     - day: Sunday
-      startTime: 04:45
-      endTime: 00:45
+      startTime: 04:30
+      endTime: 01:00
   timezone: America/Los_Angeles
 amenities:
   - bathroom

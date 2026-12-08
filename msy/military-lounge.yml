@@ -1,0 +1,45 @@
+name: Military Lounge
+slug: msy-military-lounge
+location: Landside (before security), Level 3 (Ticketing), across from the Alaska Airlines counter
+access:
+  - credential: military
+    restrictions: Active military with valid ID.
+allowsArrivals: false
+operator: Louis Armstrong New Orleans International Airport
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "29.995534349420385"
+longitude: "-90.25637090206148"
+terminal: Landside (before security)
+hours:
+  days:
+    - day: Monday
+      startTime: 08:00
+      endTime: 20:00
+    - day: Tuesday
+      startTime: 08:00
+      endTime: 20:00
+    - day: Wednesday
+      startTime: 08:00
+      endTime: 20:00
+    - day: Thursday
+      startTime: 08:00
+      endTime: 20:00
+    - day: Friday
+      startTime: 08:00
+      endTime: 16:00
+    - day: Saturday
+      startTime: 08:00
+      endTime: 16:00
+    - day: Sunday
+      startTime: 08:00
+      endTime: 20:00
+  timezone: America/Chicago
+amenities:
+  - bag_locker
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

@@ -1,0 +1,55 @@
+name: Air India Maharaja Lounge
+slug: sfo-air-india-maharaja-lounge-a1
+location: International Terminal A, Level 4, near gate A1, after security
+access:
+  - credential: amex_platinum
+    restrictions: null
+  - credential: amex_platinum_business
+    restrictions: null
+  - credential: priority_pass
+    restrictions: Max. 2 hour stay.
+allowsArrivals: false
+operator: Air India
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "37.61464360217598"
+longitude: "-122.38821834325792"
+terminal: International Terminal A
+hours:
+  days:
+    - day: Monday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Tuesday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Wednesday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Thursday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Friday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Saturday
+      startTime: 07:00
+      endTime: 23:59
+    - day: Sunday
+      startTime: 07:00
+      endTime: 23:59
+  timezone: America/Los_Angeles
+amenities:
+  - bathroom
+  - bar
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+closed: false

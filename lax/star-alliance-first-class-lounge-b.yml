@@ -38,25 +38,25 @@ terminal: Tom Bradley International Terminal (Terminal B)
 hours:
   days:
     - day: Monday
-      startTime: 09:00
+      startTime: 08:30
       endTime: 01:00
     - day: Tuesday
-      startTime: 09:00
+      startTime: 08:30
       endTime: 01:00
     - day: Wednesday
-      startTime: 07:00
+      startTime: 08:30
       endTime: 01:00
     - day: Thursday
-      startTime: 07:00
+      startTime: 08:30
       endTime: 01:00
     - day: Friday
-      startTime: 09:00
+      startTime: 08:30
       endTime: 01:00
     - day: Saturday
-      startTime: 07:00
+      startTime: 08:30
       endTime: 01:00
     - day: Sunday
-      startTime: 07:00
+      startTime: 08:30
       endTime: 01:00
   timezone: America/Los_Angeles
 amenities:

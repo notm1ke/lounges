@@ -1,6 +1,6 @@
 name: The Club at PIT
 slug: pit-the-club-pit-c51
-location: Concourse C, between Bar Symon and gate C51
+location: Concourse C, near gate C51
 access:
   - credential: lounge_key
     restrictions: null

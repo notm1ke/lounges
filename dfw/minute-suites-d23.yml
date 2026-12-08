@@ -54,4 +54,4 @@ foodOptions:
   - Food For Sale
 drinks:
   - Premium Drinks For Sale
-closed: false
+closed: true # temporarily closed (renovation since 2026-10-01); reopening TBD, checked 2026-12

@@ -4,10 +4,6 @@ location: Concourse A, near gate A14
 access:
   - credential: chase_sapphire_reserve
     restrictions: null
-  - credential: lounge_key
-    restrictions: null
-  - credential: priority_pass
-    restrictions: One visit per year
 allowsArrivals: false
 operator: Chase
 alliance: None

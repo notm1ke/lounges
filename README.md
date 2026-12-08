@@ -82,6 +82,24 @@ drinks:
 closed: false
 ```
 
+
+#### Multiple opening windows
+
+If a lounge opens more than once in a day (for example a morning and an evening window), repeat the day with one entry per window, in chronological order. `endTime` may be earlier than `startTime` when a window runs past midnight.
+
+```yml
+hours:
+  days:
+    - day: Monday
+      startTime: 10:30
+      endTime: 13:50
+    - day: Monday
+      startTime: 21:30
+      endTime: 00:50
+```
+
+Every `startTime` / `endTime` must be a single `HH:MM` value (no commas).
+
 ### Contributing
 
 All of the lounge data in this repository is specifically in YAML format so it easier to contribute and make changes. If you notice anything wrong, or would like to contribute new lounge information, please feel free to submit a PR.

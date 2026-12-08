@@ -64,7 +64,7 @@ hours:
     - day: Sunday
       startTime: 07:00
       endTime: 00:00
-  timezone: America/Los_Angeles
+  timezone: America/Chicago
 amenities:
   - bathroom
   - bar

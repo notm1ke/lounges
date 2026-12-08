@@ -31,25 +31,25 @@ terminal: Terminal 1
 hours:
   days:
     - day: Monday
-      startTime: 05:00
+      startTime: 04:00
       endTime: 20:00
     - day: Tuesday
-      startTime: 05:00
+      startTime: 04:00
       endTime: 20:00
     - day: Wednesday
-      startTime: 05:00
-      endTime: 20:00
+      startTime: 04:00
+      endTime: 21:00
     - day: Thursday
-      startTime: 05:00
-      endTime: 20:00
+      startTime: 04:00
+      endTime: 21:00
     - day: Friday
-      startTime: 05:00
-      endTime: 20:00
+      startTime: 04:00
+      endTime: 21:00
     - day: Saturday
-      startTime: 05:00
+      startTime: 04:00
       endTime: 20:00
     - day: Sunday
-      startTime: 05:00
+      startTime: 04:00
       endTime: 20:00
   timezone: America/Los_Angeles
 amenities:

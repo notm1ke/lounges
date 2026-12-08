@@ -36,25 +36,25 @@ terminal: Terminal 2, Concourse E
 hours:
   days:
     - day: Monday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
     - day: Tuesday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
     - day: Wednesday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
     - day: Thursday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
     - day: Friday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
     - day: Saturday
       startTime: 05:15
       endTime: 20:15
     - day: Sunday
-      startTime: 05:15
+      startTime: 04:15
       endTime: 22:15
   timezone: America/New_York
 amenities:

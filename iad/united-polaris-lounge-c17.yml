@@ -5,7 +5,7 @@ access: []
 allowsArrivals: false
 operator: United
 alliance: Star Alliance
-allianceLevel: ""
+allianceLevel: None
 allianceMembers:
   - Aegean
   - Air Canada

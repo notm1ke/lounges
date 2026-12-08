@@ -9,14 +9,6 @@ access:
     restrictions: When flying a Star Alliance member airline.
   - credential: air_canada_maple_leaf
     restrictions: When flying a Star Alliance member airline.
-  - credential: amex_centurion
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum_business
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
-  - credential: amex_platinum_intl
-    restrictions: When flying Lufthansa, SWISS, or Austrian.
 allowsArrivals: false
 operator: Lufthansa
 alliance: Star Alliance

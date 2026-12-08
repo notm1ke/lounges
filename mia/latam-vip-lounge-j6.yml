@@ -30,26 +30,26 @@ terminal: Concourse J
 hours:
   days:
     - day: Monday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 05:30
+      endTime: 01:00
     - day: Tuesday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 06:30
+      endTime: 01:00
     - day: Wednesday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 06:30
+      endTime: 01:00
     - day: Thursday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 06:30
+      endTime: 01:00
     - day: Friday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 06:30
+      endTime: 01:00
     - day: Saturday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 05:30
+      endTime: 01:00
     - day: Sunday
-      startTime: 07:00
-      endTime: 00:00
+      startTime: 06:30
+      endTime: 01:00
   timezone: America/New_York
 amenities:
   - bathroom

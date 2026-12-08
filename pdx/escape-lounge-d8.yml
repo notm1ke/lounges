@@ -1,0 +1,66 @@
+name: Escape Lounges
+slug: pdx-escape-lounge-d8
+location: Concourse D, between gates D8 and D10
+access:
+  - credential: amex_centurion
+    restrictions: null
+  - credential: amex_platinum
+    restrictions: null
+  - credential: amex_platinum_business
+    restrictions: null
+  - credential: amex_platinum_intl
+    restrictions: null
+  - credential: amex_delta_reserve
+    restrictions: null
+  - credential: priority_pass
+    restrictions: null
+allowsArrivals: false
+operator: Escape
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "45.59088440212119"
+longitude: "-122.59444534778596"
+terminal: Concourse D
+hours:
+  days:
+    - day: Monday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Tuesday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Wednesday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Thursday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Friday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Saturday
+      startTime: 04:30
+      endTime: 23:59
+    - day: Sunday
+      startTime: 04:30
+      endTime: 23:59
+  timezone: America/Los_Angeles
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - press
+  - tv
+  - fim
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+  - Complimentary Liquor
+  - Premium Drinks For Sale
+closed: false

@@ -40,28 +40,50 @@ latitude: "40.64332587514337"
 longitude: "-73.77934902906419"
 terminal: Terminal 4
 hours:
+  # two windows per sleepinginairports.net; Priority Pass/Mastercard list 05:00-13:30 (card access window). Unconfirmed by Virgin; checked 2026-12
   days:
     - day: Monday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Monday
+      startTime: 14:00
+      endTime: 23:30
     - day: Tuesday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Tuesday
+      startTime: 14:00
+      endTime: 23:30
     - day: Wednesday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Wednesday
+      startTime: 14:00
+      endTime: 23:30
     - day: Thursday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Thursday
+      startTime: 14:00
+      endTime: 23:30
     - day: Friday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Friday
+      startTime: 14:00
+      endTime: 23:30
     - day: Saturday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Saturday
+      startTime: 14:00
+      endTime: 23:30
     - day: Sunday
       startTime: 05:00
-      endTime: 08:00,15:00
+      endTime: 08:00
+    - day: Sunday
+      startTime: 14:00
+      endTime: 23:30
   timezone: America/New_York
 amenities:
   - bathroom

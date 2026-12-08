@@ -1,0 +1,46 @@
+name: USO Center (USO Indiana)
+slug: ind-uso-center
+location: Landside, lower level near baggage claim 3
+access:
+  - credential: military
+    restrictions: null
+allowsArrivals: false
+operator: USO
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "39.71451125614426"
+longitude: "-86.29649089960111"
+terminal: Main Terminal
+hours:
+  days:
+    - day: Monday
+      startTime: 08:00
+      endTime: 17:00
+    - day: Tuesday
+      startTime: 08:00
+      endTime: 17:00
+    - day: Wednesday
+      startTime: 08:00
+      endTime: 17:00
+    - day: Thursday
+      startTime: 08:00
+      endTime: 17:00
+    - day: Friday
+      startTime: 08:00
+      endTime: 17:00
+    - day: Saturday
+      startTime: 11:00
+      endTime: 15:00
+    - day: Sunday
+      startTime: 11:00
+      endTime: 15:00
+  timezone: America/Indiana/Indianapolis
+amenities:
+  - complimentary_wifi
+  - accessible
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

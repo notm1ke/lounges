@@ -4,6 +4,8 @@ location: Terminal 1, near gate A18
 access:
   - credential: hawaiian_premier_club
     restrictions: null
+  - credential: priority_pass
+    restrictions: null
 allowsArrivals: false
 operator: Hawaiian Airlines
 alliance: None

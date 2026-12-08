@@ -1,0 +1,70 @@
+name: British Airways Lounge
+slug: mia-british-airways-lounge-e20
+location: Concourse E, after shuttle train, above gates E20-E33
+access:
+  - credential: qantas_club
+    restrictions: When flying Qantas or Jetstar.
+allowsArrivals: false
+operator: British Airways
+alliance: OneWorld
+allianceLevel: oneworld Sapphire
+allianceMembers:
+  - Alaska Airlines
+  - American Airlines
+  - British Airways
+  - Cathay Pacific
+  - EVA Air
+  - Finnair
+  - Iberia
+  - Japan Airlines
+  - Malaysia Airlines
+  - Qantas
+  - Qatar Airways
+  - Royal Air Maroc
+  - Royal Jordanian
+  - SriLankan
+latitude: "25.79492615607932"
+longitude: "-80.27967453002931"
+terminal: Concourse E
+hours:
+  days:
+    - day: Monday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Tuesday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Wednesday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Thursday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Friday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Saturday
+      startTime: 13:00
+      endTime: 23:00
+    - day: Sunday
+      startTime: 13:00
+      endTime: 23:00
+  timezone: America/New_York
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+  - Complimentary Soups
+  - Complimentary Finger Food
+  - Complimentary Full Service Restaurant
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary House Wine And Beer
+  - Complimentary Liquor
+closed: false

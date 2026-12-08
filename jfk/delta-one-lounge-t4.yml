@@ -5,7 +5,7 @@ access: []
 allowsArrivals: false
 operator: Delta
 alliance: SkyTeam
-allianceLevel: ""
+allianceLevel: None
 allianceMembers:
   - Air France
   - Delta

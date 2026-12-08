@@ -2,6 +2,10 @@ name: Virgin Atlantic Clubhouse
 slug: sfo-virgin-atlantic-clubhouse-a
 location: International Terminal A, left immediately after security, 5th floor
 access:
+  - credential: amex_platinum
+    restrictions: null
+  - credential: amex_platinum_business
+    restrictions: null
   - credential: el_al_king_david_club
     restrictions: null
   - credential: lounge_key

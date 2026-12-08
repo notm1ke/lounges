@@ -37,7 +37,7 @@ hours:
   days:
     - day: Monday
       startTime: 04:00
-      endTime: 20:30
+      endTime: 19:30
     - day: Tuesday
       startTime: 04:00
       endTime: 19:30
@@ -46,16 +46,16 @@ hours:
       endTime: 19:30
     - day: Thursday
       startTime: 04:00
-      endTime: 20:30
+      endTime: 19:30
     - day: Friday
       startTime: 04:00
-      endTime: 20:30
+      endTime: 19:30
     - day: Saturday
       startTime: 04:00
       endTime: 19:30
     - day: Sunday
       startTime: 04:00
-      endTime: 20:30
+      endTime: 19:30
   timezone: America/New_York
 amenities:
   - bathroom

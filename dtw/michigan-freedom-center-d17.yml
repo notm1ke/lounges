@@ -1,0 +1,49 @@
+name: Michigan Freedom Center
+slug: dtw-michigan-freedom-center-d17
+location: Warren C. Evans Terminal, Concourse D, near gate D17
+access:
+  - credential: military
+    restrictions: null
+allowsArrivals: false
+operator: Michigan Freedom Center
+alliance: None
+allianceLevel: None
+allianceMembers: []
+latitude: "42.222912345108256"
+longitude: "-83.35071802139284"
+terminal: Warren C. Evans Terminal
+hours:
+  days:
+    - day: Monday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Tuesday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Wednesday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Thursday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Friday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Saturday
+      startTime: 06:00
+      endTime: 19:00
+    - day: Sunday
+      startTime: 06:00
+      endTime: 19:00
+  timezone: America/Detroit
+amenities:
+  - bathroom
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - tv
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

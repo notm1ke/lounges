@@ -3,9 +3,7 @@ slug: sav-passport-club-10
 location: Between gates 10-12
 access:
   - credential: united_club
-    restrictions: null
-  - credential: american_admirals_club
-    restrictions: null
+    restrictions: United Club Infinite Card only. No guests.
   - credential: delta_sky_club
     restrictions: null
   - credential: amex_centurion
@@ -16,6 +14,16 @@ access:
     restrictions: null
   - credential: amex_platinum_intl
     restrictions: null
+  - credential: amex_delta_reserve
+    restrictions: null
+  - credential: chase_sapphire_reserve
+    restrictions: null
+  - credential: american_citi_executive
+    restrictions: null
+  - credential: jpmorgan_reserve
+    restrictions: null
+  - credential: priority_pass
+    restrictions: Prestige membership tier only.
 allowsArrivals: false
 operator: Independent
 alliance: None
@@ -32,26 +40,26 @@ terminal: ""
 hours:
   days:
     - day: Monday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Tuesday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Wednesday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Thursday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Friday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Saturday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
     - day: Sunday
-      startTime: 07:00
-      endTime: 17:00
+      startTime: 05:30
+      endTime: 19:00
   timezone: America/New_York
 amenities:
   - bathroom

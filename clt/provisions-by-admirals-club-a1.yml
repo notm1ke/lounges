@@ -1,0 +1,66 @@
+name: Provisions by Admirals Club
+slug: clt-provisions-by-admirals-club-a1
+location: Concourse A, next to gate A1
+access:
+  - credential: military
+    restrictions: null
+  - credential: american_admirals_club
+    restrictions: null
+  - credential: alaska_plus
+    restrictions: null
+  - credential: qantas_club
+    restrictions: When flying Qantas or JetStar.
+  - credential: american_citi_executive
+    restrictions: null
+allowsArrivals: false
+operator: American Airlines
+alliance: OneWorld
+allianceLevel: oneworld Sapphire
+allianceMembers:
+  - Alaska Airlines
+  - American Airlines
+  - British Airways
+  - Cathay Pacific
+  - Finnair
+  - Iberia
+  - Japan Airlines
+  - Malaysia Airlines
+  - Qantas
+  - Qatar Airways
+  - Royal Air Maroc
+  - Royal Jordanian
+  - SriLankan
+latitude: "35.22248388584376"
+longitude: "-80.946723818779"
+terminal: Concourse A
+hours:
+  days:
+    - day: Monday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Tuesday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Wednesday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Thursday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Friday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Saturday
+      startTime: 06:15
+      endTime: 21:15
+    - day: Sunday
+      startTime: 06:15
+      endTime: 21:15
+  timezone: America/New_York
+amenities:
+  - accessible
+foodOptions:
+  - Complimentary Snacks
+drinks:
+  - Complimentary Soft Drinks
+closed: false

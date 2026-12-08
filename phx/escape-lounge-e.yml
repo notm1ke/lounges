@@ -23,7 +23,7 @@ access:
 allowsArrivals: false
 operator: Escape
 alliance: None
-allianceLevel: ""
+allianceLevel: None
 allianceMembers:
   - Alaska Airlines
 latitude: "33.43538982901941"

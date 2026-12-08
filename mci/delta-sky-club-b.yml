@@ -53,7 +53,7 @@ terminal: Concourse B
 hours:
   days:
     - day: Monday
-      startTime: 09:15
+      startTime: 04:15
       endTime: 18:30
     - day: Tuesday
       startTime: 04:15

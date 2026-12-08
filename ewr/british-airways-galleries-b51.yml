@@ -29,28 +29,7 @@ latitude: "40.690223775993466"
 longitude: "-74.1761071481323"
 terminal: Terminal B, Satellite B2
 hours:
-  days:
-    - day: Monday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Tuesday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Wednesday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Thursday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Friday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Saturday
-      startTime: 04:30
-      endTime: 08:00,15:15
-    - day: Sunday
-      startTime: 04:30
-      endTime: 08:00,15:15
+  days: [] # no hours: temporarily closed for refurbishment until summer 2027; reopening hours not yet published (checked 2026-12)
   timezone: America/New_York
 amenities:
   - bathroom
@@ -70,4 +49,4 @@ foodOptions:
 drinks:
   - Complimentary Soft Drinks
   - Complimentary Full Bar
-closed: false
+closed: true # temporarily closed for refurbishment since 2026-07-31; reopening expected summer 2027

@@ -16,7 +16,7 @@ hours:
   days:
     - day: Monday
       startTime: 08:00
-      endTime: 20:00
+      endTime: 23:00
     - day: Tuesday
       startTime: 08:00
       endTime: 20:00
@@ -30,10 +30,10 @@ hours:
       startTime: 08:00
       endTime: 20:00
     - day: Saturday
-      startTime: 08:00
+      startTime: 08:30
       endTime: 20:00
     - day: Sunday
-      startTime: 08:00
+      startTime: 08:30
       endTime: 20:00
   timezone: Pacific/Honolulu
 amenities:

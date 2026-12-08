@@ -1,0 +1,77 @@
+name: Air France Lounge
+slug: ord-air-france-lounge-m17
+location: Terminal 5, near gate M17
+access:
+  - credential: delta_sky_club
+    restrictions: When flying a SkyTeam member airline.
+  - credential: priority_pass
+    restrictions: Not available 12:00-17:00. Max. 3 hour stay.
+allowsArrivals: false
+operator: Air France
+alliance: SkyTeam
+allianceLevel: SkyTeam Elite Plus
+allianceMembers:
+  - Aerolineas Argentinas
+  - Aeromexico
+  - Air Europa
+  - Air France
+  - China Airlines
+  - China Eastern
+  - Delta
+  - Emirates
+  - Garuda Indonesia
+  - Icelandair
+  - Kenya Airways
+  - KLM
+  - Korean Air
+  - MEA Middle East Airlines
+  - SAS
+  - Saudia
+  - TAROM
+  - Vietnam Airlines
+  - Virgin Atlantic
+  - Xiamen Airlines
+latitude: "41.9740"
+longitude: "-87.8896"
+terminal: Terminal 5
+hours:
+  days:
+    - day: Monday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Tuesday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Wednesday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Thursday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Friday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Saturday
+      startTime: 05:00
+      endTime: 23:30
+    - day: Sunday
+      startTime: 05:00
+      endTime: 23:30
+  timezone: America/Chicago
+amenities:
+  - bathroom
+  - bar
+  - business_center
+  - complimentary_wifi
+  - air_conditioning
+  - accessible
+  - press
+  - tv
+  - fim
+foodOptions:
+  - Complimentary Snacks
+  - Complimentary Cold Buffet
+drinks:
+  - Complimentary Soft Drinks
+  - Complimentary Full Bar
+closed: false

@@ -12,8 +12,8 @@ latitude: "27.977068263945707"
 longitude: "-82.53775666909324"
 terminal: Airside F
 hours:
-  days: []
-  timezone: ""
+  days: [] # no fixed hours: opens ~4 hours before Virgin Atlantic departures (checked 2026-12)
+  timezone: America/New_York
 amenities:
   - bathroom
   - bar

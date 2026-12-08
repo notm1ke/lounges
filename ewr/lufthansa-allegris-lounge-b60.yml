@@ -6,14 +6,6 @@ access:
     restrictions: When flying Air New Zealand.
   - credential: air_canada_maple_leaf
     restrictions: When flying Air Canada.
-  - credential: amex_centurion
-    restrictions: null
-  - credential: amex_platinum
-    restrictions: null
-  - credential: amex_platinum_business
-    restrictions: null
-  - credential: amex_platinum_intl
-    restrictions: null
   - credential: united_club
     restrictions: When flying United.
 allowsArrivals: false

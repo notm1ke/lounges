@@ -1,11 +1,7 @@
 name: The Plumeria Lounge
 slug: hnl-hawaiian-plumeria-lounge-a18
 location: Terminal 1, near gate A18, upper level
-access:
-  - credential: lounge_key
-    restrictions: null
-  - credential: priority_pass
-    restrictions: null
+access: []
 allowsArrivals: false
 operator: Hawaiian Airlines
 alliance: None

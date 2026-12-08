@@ -13,8 +13,8 @@ latitude: "40.69025439406719"
 longitude: "-74.17630791664125"
 terminal: Terminal B, Satellite B2
 hours:
-  days: []
-  timezone: ""
+  days: [] # no fixed hours: follows La Compagnie departures (checked 2026-12)
+  timezone: America/New_York
 amenities:
   - bathroom
   - bar

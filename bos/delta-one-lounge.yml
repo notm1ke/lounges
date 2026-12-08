@@ -18,26 +18,26 @@ terminal: Terminal E
 hours:
   days:
     - day: Monday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Tuesday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Wednesday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Thursday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Friday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Saturday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
     - day: Sunday
-      startTime: 14:00
-      endTime: 21:00
+      startTime: 12:00
+      endTime: 22:45
   timezone: America/New_York
 amenities:
   - bathroom

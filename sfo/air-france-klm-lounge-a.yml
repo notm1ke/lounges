@@ -20,26 +20,26 @@ terminal: International Terminal A
 hours:
   days:
     - day: Monday
-      startTime: 12:00
-      endTime: 15:45,20:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Tuesday
-      startTime: 11:00
-      endTime: 15:45,17:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Wednesday
-      startTime: 12:00
-      endTime: 15:45,08:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Thursday
-      startTime: 11:00
-      endTime: 15:45,17:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Friday
-      startTime: 11:00
-      endTime: 15:45,20:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Saturday
-      startTime: 11:00
-      endTime: 15:45,17:30
+      startTime: 10:00
+      endTime: 20:30
     - day: Sunday
-      startTime: 11:00
-      endTime: 15:45,20:30
+      startTime: 10:00
+      endTime: 20:30
   timezone: America/Los_Angeles
 amenities:
   - bathroom

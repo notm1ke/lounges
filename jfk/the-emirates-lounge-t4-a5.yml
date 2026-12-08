@@ -12,28 +12,7 @@ latitude: "40.64317025484724"
 longitude: "-73.77911109151"
 terminal: Terminal 4
 hours:
-  days:
-    - day: Monday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Tuesday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Wednesday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Thursday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Friday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Saturday
-      startTime: 06:40
-      endTime: 10:40,18:20
-    - day: Sunday
-      startTime: 06:40
-      endTime: 10:40,18:20
+  days: [] # no fixed hours: varies with the Emirates flight schedule (checked 2026-12)
   timezone: America/New_York
 amenities:
   - bathroom

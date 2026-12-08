@@ -54,25 +54,25 @@ hours:
   days:
     - day: Monday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Tuesday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Wednesday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Thursday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Friday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Saturday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
     - day: Sunday
       startTime: 04:45
-      endTime: 23:15
+      endTime: 00:30
   timezone: America/Phoenix
 amenities:
   - bathroom

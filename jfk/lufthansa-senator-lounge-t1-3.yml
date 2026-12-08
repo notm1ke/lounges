@@ -1,15 +1,7 @@
 name: Lufthansa Senator Lounge
 slug: jfk-lufthansa-senator-lounge-t1-3
 location: Terminal 1, near gate 3
-access:
-  - credential: amex_centurion
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum_business
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
-  - credential: amex_platinum_intl
-    restrictions: When flying Lufthansa, SWISS, or Austrian in Business Class.
+access: []
 allowsArrivals: false
 operator: Lufthansa
 alliance: Star Alliance

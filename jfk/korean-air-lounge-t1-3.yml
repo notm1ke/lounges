@@ -35,26 +35,47 @@ terminal: Terminal 1
 hours:
   days:
     - day: Monday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Monday
+      startTime: 21:30
+      endTime: 00:50
     - day: Tuesday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Tuesday
+      startTime: 21:30
+      endTime: 00:50
     - day: Wednesday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Wednesday
+      startTime: 21:30
+      endTime: 00:50
     - day: Thursday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Thursday
+      startTime: 21:30
+      endTime: 00:50
     - day: Friday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Friday
+      startTime: 21:30
+      endTime: 00:50
     - day: Saturday
-      startTime: 09:45
-      endTime: 13:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Saturday
+      startTime: 21:30
+      endTime: 00:50
     - day: Sunday
-      startTime: 09:45
-      endTime: 12:30,21:30
+      startTime: 10:30
+      endTime: 13:50
+    - day: Sunday
+      startTime: 21:30
+      endTime: 00:50
   timezone: America/New_York
 amenities:
   - bathroom
